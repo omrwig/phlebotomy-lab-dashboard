@@ -22,19 +22,52 @@ export const navItems: NavItem[] = [
     items: [] // Empty array as there are no child items for Dashboard
   },
   {
-    title: 'Product',
-    url: '/dashboard/product',
+    title: 'Products',
+    url: '#', // Placeholder as there is no direct link for the parent
     icon: 'product',
     shortcut: ['p', 'p'],
     isActive: false,
-    items: [] // No child items
+    items: [
+      {
+        title: 'Phlebotomy Supplies',
+        url: '/dashboard/product',
+        icon: 'product',
+        shortcut: ['p', 's']
+      },
+      {
+        title: 'My Orders',
+        url: '/dashboard/orders',
+        icon: 'billing',
+        shortcut: ['m', 'o']
+      }
+    ]
+  },
+  {
+    title: 'Samples Collection',
+    url: '#', // Placeholder as there is no direct link for the parent
+    icon: 'laboratory',
+    shortcut: ['s', 'c'],
+    isActive: false,
+    items: [
+      {
+        title: 'Request Samples Collection',
+        url: '/dashboard/samples/request',
+        icon: 'add',
+        shortcut: ['r', 's']
+      },
+      {
+        title: 'Track My Samples',
+        url: '/dashboard/samples/track',
+        icon: 'settings',
+        shortcut: ['t', 's']
+      }
+    ]
   },
   {
     title: 'Account',
     url: '#', // Placeholder as there is no direct link for the parent
     icon: 'billing',
     isActive: true,
-
     items: [
       {
         title: 'Profile',
@@ -49,14 +82,6 @@ export const navItems: NavItem[] = [
         icon: 'login'
       }
     ]
-  },
-  {
-    title: 'Kanban',
-    url: '/dashboard/kanban',
-    icon: 'kanban',
-    shortcut: ['k', 'k'],
-    isActive: false,
-    items: [] // No child items
   }
 ];
 

@@ -29,14 +29,14 @@ export const fakeProducts = {
     const sampleProducts: Product[] = [];
     function generateRandomProductData(id: number): Product {
       const categories = [
-        'Electronics',
-        'Furniture',
-        'Clothing',
-        'Toys',
-        'Groceries',
-        'Books',
-        'Jewelry',
-        'Beauty Products'
+        'Blood Collection Tubes',
+        'Needles & Syringes',
+        'Tourniquets',
+        'Antiseptic Supplies',
+        'Lancets',
+        'Collection Containers',
+        'Safety Equipment',
+        'Labeling & Documentation'
       ];
 
       return {
@@ -52,6 +52,21 @@ export const fakeProducts = {
         updated_at: faker.date.recent().toISOString()
       };
     }
+
+    // Add the SST Tube product
+    const sstTube: Product = {
+      id: 21,
+      name: 'SST Tube 9ml',
+      description:
+        'Serum Separator Tube (SST) 9ml for laboratory blood samples. Features gel barrier for clean serum separation and reliable test results.',
+      created_at: new Date('2024-01-15').toISOString(),
+      price: 2.5,
+      photo_url: 'https://api.slingacademy.com/public/sample-products/21.png',
+      category: 'Blood Collection Tubes',
+      updated_at: new Date().toISOString()
+    };
+
+    sampleProducts.push(sstTube);
 
     // Generate remaining records
     for (let i = 1; i <= 20; i++) {

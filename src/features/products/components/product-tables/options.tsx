@@ -1,10 +1,34 @@
 export const CATEGORY_OPTIONS = [
-  { value: 'Electronics', label: 'Electronics' },
-  { value: 'Furniture', label: 'Furniture' },
-  { value: 'Clothing', label: 'Clothing' },
-  { value: 'Toys', label: 'Toys' },
-  { value: 'Groceries', label: 'Groceries' },
-  { value: 'Books', label: 'Books' },
-  { value: 'Jewelry', label: 'Jewelry' },
-  { value: 'Beauty Products', label: 'Beauty Products' }
+  {
+    value: 'Blood Collection Tubes',
+    label: 'Blood Collection Tubes'
+  },
+  {
+    value: 'Needles & Syringes',
+    label: 'Needles & Syringes'
+  },
+  {
+    value: 'Tourniquets',
+    label: 'Tourniquets'
+  },
+  {
+    value: 'Antiseptic Supplies',
+    label: 'Antiseptic Supplies'
+  },
+  {
+    value: 'Lancets',
+    label: 'Lancets'
+  },
+  {
+    value: 'Collection Containers',
+    label: 'Collection Containers'
+  },
+  {
+    value: 'Safety Equipment',
+    label: 'Safety Equipment'
+  },
+  {
+    value: 'Labeling & Documentation',
+    label: 'Labeling & Documentation'
+  }
 ];
